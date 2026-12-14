@@ -38,7 +38,63 @@ _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, 
 
 - Meine Rohnotizen:
 
-1. ...
+**Gespräch 1**:
+
+1. Rückgabe-Formular im Shop [G1]
+2. Gibt Bestellnummer, Artikel und Grund (Freitext) im Formular ein [G1]
+3. Bekommt ein Etikett per E-mail [G1]
+4. Bringt das Paket zur Post [G1]
+5. Ende: Wartet, bis das Geld wieder auf dem Konto ist [G1]
+6. Schief: Falsche Bestellnummer -> Bekommt Rückfrage und schreibt Antwort [G1]
+7. Frist: 30 Tage, steht auf der Seite [G1]
+8. Unklar: ab wann die 30 Tage zählen [G1]
+
+**Gespräch 2**:
+
+9.  Die Rückgaben stehen im Shopsystem in einer Liste [G2]
+10. liest zuerst den Grund (Kaputt = Inhaberin bekommt Reklamation) [G2]
+11. überprüft Bestellnummer (Bei keiner Übereinstimmung = Rückfrage an Kunden) [G2]
+12. überprüft Lieferdatum über 30 Tage (Bei Überschreitung = weiter an Inhaberin) [G2]
+13. Bei höchstens 30 Tage: stellt beim Paketdienst ein Etikett und schickt es der Kundin [G2]
+14. Ungefähr jede zehnte passt die Bestellnummer nicht  [G2]
+15. Warten: Rückgabe liegt, bis eine Antwort kommt [G2]
+16. Menge: Rund 80 im Monat Rückgaben (gesagt), im Januar mehr [G2]
+17. Anmeldung: 5 Minuten (gesagt) [G2]
+18. Rückfrage 5 Minuten (gesagt), Rund 8 im Monat (gerechnet: 80 ÷ 10) [G2]
+19. Erstattung: 2 Minuten (gesagt) [G2]
+20. Nie benutzt: Etwa jedes zehnte Etikett (gesagt) [G2]
+21. Freitags: geht durch die Liste und schließt sie per Hand [G2]
+22. Unklar: Keine Regel, nach welchem Zeitraum genau nicht benutzte geschlossen werden [G2]
+23. Personen im Service: 2 [G2]
+24. Rückgaben: „die Rückgaben mache nur ich“ [G2]
+25. Im Urlaub: Bleibt es liegen [G2]
+26. Ohne Paket: Die Rückgabe bleibt dann offen [G2]
+27. Meldet das Lager ein Paket: klickt auf Erstatten im Shopsystem und schreibt der Kundin [G2]
+
+**Gespräch 3**:
+
+28. Prüfung: Alles drin ist und unbenutzt [G3]
+29. Legt vollständige und unbenutzte Ware zurück ins Regal [G3]
+30. Rückgabe wird als eingegangen verbucht im Shopsystem [G3]
+31. Dann sieht der Service, dass er erstatten kann [G3]
+32. Menge: 60 - 70 Pakete im Monat (gesagt) [G3]
+33. Bearbeitung im Normalfall: „4 Minuten je Paket, wenn nichts ist“ (gesagt) [G3]
+34. Benutzt oder beschädigt: "lege ich es zur Seite und sage dem Service Bescheid" [G3]
+35. Unklar: Was dann genau damit passiert (fragen: Kundenservice) [G3]
+36. Häufigkeit: selten [G3]
+
+**Gespräch 4**:
+
+37. Landet bei ihr: wenn die 30 Tage um sind [G4]
+38. Widerspruch: 30 Tage ab Lieferdatum [G2] oder ab Bestellung [G4]
+39. Überprüft den Grund und Häufigkeit der Bestellungen der Kundin [G4]
+40. Entscheidung: Meistens aus Kulanz trotzdem zurücknehmen, wenn es nicht viel zu spät ist [G4]
+41. „Kulanz entscheide nur ich“ [G4]
+42. Bei Nein: schreibt einen Satz mit Begründung an den Service, der schreibt es der Kundin [G4]
+43. Häufigkeit: vielleicht 10 im Monat (gesagt) [G4]
+44. Bearbeitungszeit: 2 - 3 Minuten je Fall (gesagt) [G4]
+45. Bau einer Automatisierung: etwa 60 Stunden (gesagt, Schätzung vom Freelancer) [G4]
+46. Wartung: 20 Stunden im Jahr (gesagt, Schätzung vom Freelancer) [G4]
 
 ---
 
@@ -53,7 +109,7 @@ _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, 
 | 3. Etikett wird verschickt                                                                             |
 | 4. Ware wird verschickt                                                                                |
 | 5. Ware wird geprüft                                                                                   |
-| 6. **Ende:** <br>- Info und Erstattung geht raus, oder <br>- Ablehnung geht raus, oder <br>- Rückgabe wird geschlossen, oder <br>- Fall geht an die Reklamation |
+| 6. **Ende:** <br> - Info und Erstattung geht raus <br> - Ablehnung geht raus <br> - Rückgabe wird geschlossen <br> - Fall geht an die Reklamation |
 
 
 
