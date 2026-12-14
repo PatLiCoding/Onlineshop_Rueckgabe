@@ -11,7 +11,7 @@ Spring nicht zurück und „verbessere" die Notizen. Fehler und Lücken gehören
 
 ---
 
-**Fall:** `...`
+**Fall:** `Onlineshop Rückgabe`
 
 **Der Fall in 3–5 Sätzen**
 
@@ -46,20 +46,41 @@ _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, 
 
 > Schreib links, was passiert, ohne Namen und Rollen. Schreib rechts, wer es macht. Nutze deine Rohnotizen. **Links zuerst.**
 
-| Prozess-Ebene: Was passiert | Workflow-Ebene: Wer macht was wie |
-| --------------------------- | --------------------------------- |
-| 1. **Start:**               | 1. **Trigger:** … _(Familie: …)_  |
-|                             |                                   |
-|                             |                                   |
-| x. **Ende:**                |                                   |
-|                             |                                   |
+| Prozess-Ebene: Was passiert                                                                            | 
+| ------------------------------------------------------------------------------------------------------ | 
+| 1. **Start: Rückgabeformular wird abgeschickt**                                                        | 
+| 2. Rückgabeformular wird geprüft                                                                       |
+| 3. Etikett wird verschickt                                                                             |
+| 4. Ware wird verschickt                                                                                |
+| 5. Ware wird geprüft                                                                                   |
+| 6. **Ende:** <br>- Info und Erstattung geht raus, oder <br>- Ablehnung geht raus, oder <br>- Rückgabe wird geschlossen, oder <br>- Fall geht an die Reklamation |
+
+
+
+| Workflow-Ebene: Wer macht was wie                                                                              |
+| -------------------------------------------------------------------------------------------------------------- |
+| 1. **Trigger: Kunde füllt ein Rückgabeformular aus und schickt es ab**  _(Familie: Jemand stößt an)_           |
+| 2. Kundenservice prüft das Formular  `<- Übergabe`                                                             |
+| 3. Bei Kaputt: Kundenservice gibt an Inhaberin weiter -> **Ende: Fall geht an die Reklamation**  `<- Übergabe` |
+| 4. Bei Unklarheit: Kundenservice stellt Rückfrage an den Kunden                                                |
+| 5. Bei über 30 Tage: Kundenservice gibt an Inhaberin weiter  `<- Übergabe`                                     |
+| 6. Inhaberin lehnt Rückgabe ab oder sagt zu, und gibt Kundenservice Bescheid  `<- Übergabe`                    |
+| 7. Bei Ablehnung: **Ende: Kundenservice informiert Kunden**                                                    |
+| 8. Bei Annahme: Kundenservice schickt Etikett für das Rückgabepaket                                            |
+| 9. Kunde schickt keine Ware zurück: **Ende: Kundenservice schließt Rückgabe**  `<- Übergabe`                   |
+| 10.Kunde schickt die Waren zurück: Lager prüft die Rücksendung  `<- Übergabe`                                  |
+| 11.Bei Beschädigt/ Unvollständig: Lager schickt Meldung an den Kundenservice  `<- Übergabe`                    |
+| 12.Bei Vollständigkeit: Lager bucht es als Eingegangen ein                                                     |
+| 13.Kundenservice erstattet zurück  `<- Übergabe`                                                               |
+| 14.**Ende: Kunde bekommt Info vom Kundenservice**                                                              |
+
 
 _Schreib beim Trigger die Familie dazu: etwas kommt an · die Uhr · jemand stößt an._
 _Wechselt in einer Zeile rechts die Arbeit den Besitzer (eine andere Rolle macht weiter), markier sie mit `← Übergabe`._
 
 | Prozess-Ebene | Workflow-Ebene | Differenz    |
 | ------------- | -------------- | ------------ |
-| `_` Schritte  | `_` Schritte   | `_` Schritte |
+| `6` Schritte  | `14` Schritte   | `8` Schritte |
 
 ---
 
