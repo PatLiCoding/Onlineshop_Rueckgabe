@@ -17,7 +17,7 @@ Spring nicht zurück und „verbessere" die Notizen. Fehler und Lücken gehören
 
 _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, was wichtig ist. Es ist der Verständnistest für dich und die Einleitung für alle, die die Mappe nicht kennen._
 
-- ...
+Die Kundin möchte eine Rückgabe stellen und füllt dafür ein Formular mit Bestellnummer, Artikel und Begründung aus. Ist es eine Reklamation, geht sie an die Inhaberin und läuft anders weiter, und ist die Frist von 30 Tagen überschritten, entscheidet die Inhaberin über eine Kulanz. Wenn die Bestellnummer passt und die Rückgabe angenommen wird, bekommt die Kundin ein Etikett und verschickt das Paket, das Lager prüft es auf Vollständigkeit und Beschädigung, bucht es ein und der Service erstattet. Sagt die Inhaberin Nein, bekommt die Kundin eine Ablehnung, und kommt kein Paket, wird die Rückgabe irgendwann von Hand geschlossen. Offen ist zum Beispiel, was bei beschädigter Ware passiert und ob die 30 Tage ab Lieferdatum oder ab Bestellung zählen.
 
 ---
 
@@ -136,7 +136,7 @@ _Wechselt in einer Zeile rechts die Arbeit den Besitzer (eine andere Rolle macht
 
 | Prozess-Ebene | Workflow-Ebene | Differenz    |
 | ------------- | -------------- | ------------ |
-| `6` Schritte  | `14` Schritte   | `8` Schritte |
+| `6` Schritte  | `14` Schritte  | `8` Schritte |
 
 ---
 
