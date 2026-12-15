@@ -168,25 +168,50 @@ _Nein-Weg und Fehlerpfad sind nicht dasselbe. Eine Ablehnung ist ein vorgesehene
 
 **Basiszahlen**
 
-| Rolle | Durchläufe / Monat | Minuten je Durchlauf | Herkunft (gesagt / geschätzt / gerechnet) | automatisierbar % |
-| ----- | ------------------ | -------------------- | ----------------------------------------- | ----------------- |
-|       |                    |                      |                                           |                   |
+| Rolle                     | Durchläufe / Monat         | Minuten je Durchlauf | Herkunft (gesagt / geschätzt / gerechnet)                       | automatisierbar %                                                                                                 |
+| ------------------------- | -------------------------- | -------------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Anmeldung: Kundenservice  | 80 (Januar mehr)           | 5                    | Gesagt G2 Z.16 u. 17                                            | 80 % geschätzt: Bestellnummer, Datum und Etikett sind feste Regeln, nur das Lesen des Grunds bleibt beim Menschen |
+| Rückfrage: Kundenservice  | 8 im Monat                 | 5                    | Durchläufe gerechnet: 80 ÷ 10, Dauer gesagt (G2 Z. 18)          | 0 %: Text schreiben und lesen (Freitext)                                                                          |
+| Erstattung: Kundenservice | 65 im Monat                | 2                    | Menge abgeglichen mit Lager (G3 Z. 32), Dauer gesagt (G2 Z. 27) | 100%: ein Klick plus eine immer ähnliche Nachricht                                                                |
+| Prüfung der Ware: Lager   | 65 (60 bis 70, Mittelwert) | 4                    | Gesagt (G3 Z. 32 u. 33), Mittelwert gerechnet                   | 0 %: ein Computer kann nicht prüfen, ob alles da und unbenutzt ist                                                |
+| Entscheidung: Inhaberin   | 10 im Monat                | 3                    | Gesagt 2 bis 3 Min. (G4 Z. 44), mit 3 gerechnet                 | 0 %: Urteile zählen 0 %                                                                                           |
+| Absage: Kundenservice     | nicht gesagt               | nicht gesagt         | nicht gesagt                                                    | 50 % geschätzt, Annahme: Textbaustein plus der Satz der Inhaberin, Inhalt nicht bekannt.                          |
+| Schließung: Kundenservice | 8                          | nicht gesagt         | Gerechnet, Annahme: jedes zehnte Etikett (G2 Z. 20)             | 100 % geschätzt: heute ohne Regel (G2 Z. 22), automatisierbar, sobald eine Frist festgelegt ist                   |
+> Absage und Schließung haben keine Minuten und sind in der Rechnung nicht enthalten.
 
 _Urteile zählen 0 %. Rückfragen und Sonderwege rechnest du als eigene Zeile, mit eigenem Anteil._
 _automatisierbar %: Welcher Anteil der Minuten könnte ohne Menschen laufen? Schätz und schreib eine kurze Begründung dazu, oder nimm die Kursvorgabe._
 _Gleich die Mengen zwischen den Rollen ab: Passt, was bei der einen Rolle reingeht, zu dem, was bei der nächsten ankommt?_
 
-**Bau / Wartung:** Bau `_` h einmalig · Wartung `_` h jedes Jahr _(Kursvorgabe oder eigene Schätzung mit Begründung)_
+**Bau / Wartung:** Bau 60 h einmalig · Wartung 20 h jedes Jahr (Freelancer-Schätzung, G4 Z. 45 und 46)
 
 **Rechnung**
 
 ```
-manuell      = Summe (Durchläufe/Monat × 12 × Minuten ÷ 60)  = ___ h/Jahr
-einsparbar   = Summe (manuell je Rolle × automatisierbar %)  = ___ h/Jahr
-Jahr 1       = einsparbar − Bau − Wartung                    = ___ h
-ab Jahr 2    = einsparbar − Wartung                          = ___ h/Jahr
-Amortisation = Bau ÷ ((einsparbar − Wartung) ÷ 12)           = ___ Monate
+
+manuell      = Summe (Durchläufe/Monat × 12 × Minuten ÷ 60)  = 172 h/Jahr
+	Anmeldung: 80 x 12 x 5 ÷ 60 = 80 h/Jahr
+	Rückfragen: 8 x 12 x 5 ÷ 60 = 8 h/Jahr
+	Erstattung: 65 x 12 x 2 ÷ 60 = 26 h/Jahr
+	Prüfung: 65 x 12 x 4 ÷ 60 = 52 h/Jahr
+	Entscheidung: 10 x 12 x 3 ÷ 60 = 6 h/Jahr
+
+einsparbar   = Summe (manuell je Rolle × automatisierbar %)  = 90 h/Jahr
+	Anmeldung:  80 h x 80 % = 64 h/Jahr
+	Rückfragen:  8 h x 0 % = 0 h/Jahr
+	Erstattung: 26 h x 100 % = 26 h/Jahr
+	Prüfung: 52 h x 0 % = 0 h/Jahr
+	Entscheidung: 6 h  x 0 % = 0 h/Jahr
+
+Jahr 1    = einsparbar 90 h − Bau 60 h − Wartung 20 h    = 10 h
+
+ab Jahr 2    = einsparbar 90 h − Wartung 20 h    = 70 h/Jahr
+
+Amortisation    = Bau 60h ÷ ((einsparbar 90 h − Wartung 20 h) ÷ 12)    ≈ 10,3 Monate
+
 ```
+> Absage und Schließung haben keine Minuten und sind in der Rechnung nicht enthalten.
+
 
 **Die drei Regeln**
 
