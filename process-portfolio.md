@@ -340,12 +340,21 @@ _Jeder Pfad braucht mindestens einen Testfall, auch jeder Fehlerpfad. Grenzwerte
 _Hier kommt hin, was unklar, widersprüchlich oder nicht gefragt ist, auch wenn du es oben schon als `unklar` oder `unbekannt` notiert hast. Diese Tabelle ist deine Liste für die nächsten Rückfragen. Wer jeweils die Antwort kennt, steht in der Spalte „Wen fragen?“._
 
 
-| Offene Frage / offener Punkt                                                                                            | Wo in der Mappe                            | Wen fragen?              |
-| ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------ |
-| Beschädigte oder unvollständige Ware: Was passiert danach?                                                              | Abschnitt 2, Fehlerpfade (G3 Z. 34 und 35) | Kundenservice, Inhaberin |
-| Schnittstelle (API), Zugang, und testen                                                                                 | Abschnitt 2, System (G4 Z. 45 und 46)      | Freelancer, Inhaberin    |
-| Datum: Zählen die 30 Tage ab Lieferung oder ab Bestellung?                                                              | Abschnitt 2, Daten (G2 Z. 12, G4 Z. 37)    | Inhaberin                |
-| Schließen: Nach welcher Frist wird eine Rückgabe ohne Paket geschlossen? (Kundenservice sagt es gibt keine klare Regel) | Abschnitt 2, Ergebnisarten (G2 Z. 22)      | Inhaberin                |
-| Schließen: Wer informiert die Kundin?                                                                                   | Abschnitt 2, Ergebnisarten (G2 Z. 21)      | Kundenservice, Inhaberin |
-| Rückfrage: Was passiert, wenn die Kundin nicht antwortet? Wann wird die Rückgabe dann geschlossen?                      | Abschnitt 2, Fehlerpfade (G2 Z. 15)        | Kundenservice, Inhaberin |
+
+| Offene Frage / offener Punkt                                                                                            | Wo in der Mappe                                          | Wen fragen?              |
+| ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | ------------------------ |
+| Beschädigte oder unvollständige Ware: Was passiert danach?                                                              | Abschnitt 2, Fehlerpfade (G3 Z. 34 und 35)               | Kundenservice, Inhaberin |
+| Schnittstelle (API), Zugang, und testen                                                                                 | Abschnitt 2, System (G4 Z. 45 und 46)                    | Freelancer, Inhaberin    |
+| Datum: Zählen die 30 Tage ab Lieferung oder ab Bestellung?                                                              | Abschnitt 2, Daten (G2 Z. 12, G4 Z. 37)                  | Inhaberin                |
+| Schließen: Nach welcher Frist wird eine Rückgabe ohne Paket geschlossen? (Kundenservice sagt es gibt keine klare Regel) | Abschnitt 2, Ergebnisarten (G2 Z. 22)                    | Inhaberin                |
+| Schließen: Wer informiert die Kundin?                                                                                   | Abschnitt 2, Ergebnisarten (G2 Z. 21)                    | Kundenservice, Inhaberin |
+| Rückfrage: Was passiert, wenn die Kundin nicht antwortet? Wann wird die Rückgabe dann geschlossen?                      | Abschnitt 2, Fehlerpfade (G2 Z. 15)                      | Kundenservice, Inhaberin |
+| Absage: Wie viele im Monat, und wie lange dauert eine?                                                                  | Abschnitt 3, Basiszahlen (Zeile Absage)                  | Kundenservice            |
+| Absage: Wäre die Absage mit Textbausteinen automatisierbar?                                                             | Abschnitt 3, Basiszahlen (Zeile Absage)                  | Inhaberin                |
+| Schließung: Wie lange dauert ein Durchlauf?                                                                             | Abschnitt 3, Basiszahlen (Zeile Schließung)              | Kundenservice            |
+| Macht der Freelancer auch die Wartung der Automatisierung?                                                              | Abschnitt 3, Was beim Menschen bleibt                    | Freelancer, Inhaberin    |
+| Was passiert, wenn der Kundenservice ausfällt?                                                                          | Abschnitt 3, Bus-Faktor                                  | Kundenservice, Inhaberin |
+| Wie viele Durchläufe sind es bei Saisonspitzen, wie z. B. im Januar?                                                    | Abschnitt 3, Basiszahlen (Zeile Anmeldung), <br>G2 Z. 16 | Kundenservice            |
+| Wie viele werden wirklich geschlossen im Monat (jedes zehnte Etikett, bezogen auf welche Zahl)?                         | Abschnitt 3, Basiszahlen (Zeile Schließung), <br>G2 Z. 20| Kundenservice            |
+
 
