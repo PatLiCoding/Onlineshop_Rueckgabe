@@ -217,11 +217,13 @@ Amortisation    = Bau 60h ÷ ((einsparbar 90 h − Wartung 20 h) ÷ 12)    ≈ 1
 
 _Alle drei Fragen sind so gestellt, dass „Ja" für die Automatisierung spricht und „Nein" dagegen._
 
-| Regel      | Frage                                                                   | bei diesem Fall |
-| ---------- | ----------------------------------------------------------------------- | --------------- |
-| 1. Aufwand | Rechnet sich der Bau? (siehe Rechnung)                                  |                 |
-| 2. Reife   | Läuft der Prozess oft und immer gleich?                                 |                 |
-| 3. Risiko  | Ist der Ablauf vollständig bekannt, mit allen Zweigen und Fehlerpfaden? |                 |
+
+| Regel       | Frage                                                                   | bei diesem Fall                                                                                                 |
+| ----------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| 1. Aufwand  | Rechnet sich der Bau? (siehe Rechnung)                                  | Ja, Amortisation ≈ 10,3 Monate, ab Jahr 2 + 70 h/Jahr. Absage und Schließung sind nicht mitgerechnet, die Ersparnis ist eher zu niedrig                                                                                                                                                                                                   |
+| 2. Reife    | Läuft der Prozess oft und immer gleich?                                 | Teilweise. Oft: 80 Rückgaben im Monat (Abschnitt 0, G2 Z. 16). Nicht immer gleich: jedes 10. Etikett wird nicht benutzt (Abschnitt 0, G2 Z. 20) und etwa 10 im Monat muss die Inhaberin entscheiden (Abschnitt 0, G4 Z. 43).                                                                                                                 |
+| 3. Risiko   | Ist der Ablauf vollständig bekannt, mit allen Zweigen und Fehlerpfaden? | Nein, siehe Abschnitt 6: unklar ist, was bei beschädigter Ware passiert, wann Rückgaben geschlossen werden und ab wann die 30 Tage zählen.                                                                                                                                                                                                   |
+
 
 **Was beim Menschen bleibt:** Entscheidung · Kommunikation · Follow-up · Eskalation · Wartung
 
