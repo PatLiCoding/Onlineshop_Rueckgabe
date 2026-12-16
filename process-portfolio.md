@@ -226,10 +226,40 @@ _Alle drei Fragen sind so gestellt, dass „Ja" für die Automatisierung spricht
 
 
 **Was beim Menschen bleibt:** Entscheidung · Kommunikation · Follow-up · Eskalation · Wartung
+```
+Entscheidung:
+- Kundenservice (ob Reklamation, G2 Z. 10) 
+- Inhaberin (Kulanz, G4 Z. 40 und 41) 
+- Lager (Zustand der Ware, G3 Z. 28 u. 34)
 
-- **Urteil:** Lohnt sich / Lohnt sich nicht / Lohnt sich nur, wenn …
+Kommunikation:
+- Kundenservice liest den Grund (G2 Z. 10) 
+- Kundenservice schreibt Rückfrage und liest die Antwort (G2 Z. 11, 15) 
+- Kundenservice schreibt der Kundin die Absage (G4 Z. 42)
+- Inhaberin liest den Grund bei Fristüberschreitung (G4 Z. 39) 
+- Inhaberin schreibt dem Kundenservice die Begründung für das Nein (G4 Z. 42) 
+- Lager meldet dem Kundenservice beschädigte oder unvollständige Ware (G3 Z. 34)
 
-- **Bus-Faktor:** Wer übernimmt, wenn diese Person morgen ausfällt?
+Follow-up:
+- Kundenservice bei Rückfragen (G2 Z. 11 u. 15)
+- Kundenservice bei nicht benutzten Etiketten, freitags per Hand, ohne Regel (G2 Z. 20 bis 22)
+- Kundenservice im Urlaub: niemand stößt es an, Rückgaben bleiben liegen (G2 Z. 24 u. 25)
+- Lager bei beschädigter Ware, weiteres unklar (G3 Z. 34 und 35, Abschnitt 6)
+
+
+Eskalation:
+- Kundenservice → Inhaberin bei Reklamation (G2 Z. 10)
+- Kundenservice → Inhaberin bei Fristüberschreitung, weil nur sie die Kulanz entscheidet (G2 Z. 12, G4 Z. 37, 41)
+- Lager → Kundenservice bei beschädigter Ware, weiteres unklar (G3 Z. 34, Abschnitt 6)
+
+Wartung:
+- Paketdienst, Formular und Regeln ändern sich laut Freelancer, daher 20 h/Jahr (G4 Z. 46, Grund laut Fallblatt) 
+- Freelancer macht das (Annahme: er betreut den Shop, G4 Z. 45)
+```
+
+**Urteil:** Lohnt sich / Lohnt sich nicht / Lohnt sich nur, wenn …
+
+**Bus-Faktor:** Wer übernimmt, wenn diese Person morgen ausfällt?
 
 ---
 
