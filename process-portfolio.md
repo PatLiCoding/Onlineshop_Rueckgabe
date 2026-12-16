@@ -257,9 +257,9 @@ Wartung:
 - Freelancer macht das (Annahme: er betreut den Shop, G4 Z. 45)
 ```
 
-**Urteil:** Lohnt sich / Lohnt sich nicht / Lohnt sich nur, wenn …
+**Urteil:** Lohnt sich nur, wenn man feste Regeln setzt, wie Ablauf der Frist oder bei der Schließung der Rückgabe. Rechnerisch beträgt die Amortisation schon jetzt ≈ 10,3 Monate, ab Jahr 2 + 70 h/Jahr.
 
-**Bus-Faktor:** Wer übernimmt, wenn diese Person morgen ausfällt?
+**Bus-Faktor:** Die Rückgaben macht nur eine Person im Kundenservice (G2 Z. 23 und 24). Im Urlaub bleiben sie liegen, niemand übernimmt (G2 Z. 25). Bei Ausfall gilt vermutlich dasselbe (Annahme).
 
 ---
 
