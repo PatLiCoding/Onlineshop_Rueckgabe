@@ -269,6 +269,11 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 
 - Füge hier deine Diagramme als verlinkte Screenshots hinzu.
 
+<img src="legend.png" alt="Legend" height="400">
+
+![Flow_chart](flow_chart.png)
+![Swimlane](swimlane.png)
+
 **Rollen und Bahnen**
 
 - **Rollen:** mit Bahn: … · ohne Bahn: … _(jede Rolle aus den Gesprächen und jeder weitere Beteiligte, auch wer nicht befragt wurde)_
