@@ -272,7 +272,7 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 <img src="legende.png" alt="Legende" height="400">
 
 ![Flussdiagramm](flussdiagramm.png)
-![Swimlane](flussdiagramm.png)
+![Swimlane](swimlane.png)
 
 **Rollen und Bahnen**
 
