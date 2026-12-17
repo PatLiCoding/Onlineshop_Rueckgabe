@@ -269,10 +269,10 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 
 - Füge hier deine Diagramme als verlinkte Screenshots hinzu.
 
-<img src="legend.png" alt="Legend" height="400">
+<img src="legende.png" alt="Legende" height="400">
 
-![Flow_chart](flow_chart.png)
-![Swimlane](swimlane.png)
+![Flussdiagramm](flussdiagramm.png)
+![Swimlane](flussdiagramm.png)
 
 **Rollen und Bahnen**
 
