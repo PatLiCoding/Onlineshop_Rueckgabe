@@ -275,6 +275,8 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 
 ![Swimlane](swimlane.png)
 
+Entscheidungsbaum: siehe Abschnitt 5.
+
 **Rollen und Bahnen**
 
 - **Rollen:** mit Bahn: Kundin, Kundenservice, Inhaberin, Lager, Shopsystem · ohne Bahn: Paketdienst, Freelancer _(jede Rolle aus den Gesprächen und jeder weitere Beteiligte, auch wer nicht befragt wurde)_
@@ -329,7 +331,7 @@ _Prüf bei jeder Frage, ob deine Mappe sie beantwortet. Schreib „beantwortet, 
 | --------- | --------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | Swimlane  | Wer macht was in welcher Reihenfolge?         | die Methode aus dem Kurs: eine Bahn je Rolle, eigene Zeichen, keine Norm      | beantwortet, Abschnitt 4 (Swimlane mit Bahnen je Rolle und Shopsystem)                                        |
 | BPMN      | Was passiert im Geschäftsprozess?             | dasselbe in genormten Zeichen. Zeichnest du mit eigenen Zeichen: meist offen  | offen, weil ich eigene Zeichen benutzt habe (👤, lila Pfeile, F1, F2 und F3) und keine genormten BPMN-Zeichen |
-| DMN       | Wie entscheiden wir innerhalb des Prozesses?  | Entscheidungsbaum, Entscheidungen in Abschnitt 5                              |                                                                                                               |
+| DMN       | Wie entscheiden wir innerhalb des Prozesses?  | Entscheidungsbaum, Entscheidungen in Abschnitt 5                              |   beantwortet, Abschnitt 5 (Entscheidungsbaum)                                                         |
 | UML       | Wie ist das System gebaut?                    | der technische Aufbau der Automatisierung. Solange nichts gebaut ist: offen   | offen, weil noch nichts gebaut wurde, sondern nur geschätzt (Schätzung des Freelancers, G4).                  |
 
 ---
@@ -367,6 +369,7 @@ _Nicht hierher gehören Prüfungen, bei denen ein Nein in einen Fehlerpfad führ
 
 _Probe: Jeder Ausgang deiner Entscheidungen landet bei einer Ergebnisart aus Abschnitt 2._
 
+![Entscheidungsbaum](entscheidungsbaum.png)
 
 **Testfälle**
 
