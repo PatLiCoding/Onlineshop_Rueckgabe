@@ -336,25 +336,54 @@ _Prüf bei jeder Frage, ob deine Mappe sie beantwortet. Schreib „beantwortet, 
 
 ## 5 · Entscheidungen (Verzweigungen)
 
-- **Welche:** … _(jede Verzweigung, deren Antwort zu einer anderen Ergebnisart führt, als Frage mit allen möglichen Antworten, meist Ja/Nein, in der Reihenfolge des Ablaufs)_
-- **Wer entscheidet?** … _(Regel mit zwei Antworten → später If · Regel mit mehr Antworten → später Switch · Mensch → später Mensch-Schritt, nicht automatisierbar)_
-- **Hängen sie voneinander ab?** … _(Gibt es eine Entscheidung nur nach einer bestimmten Antwort auf eine andere? Beispiel: Den Manager fragt man nur, wenn der Betrag über der Grenze liegt.)_
+- **Welche:** _(jede Verzweigung, deren Antwort zu einer anderen Ergebnisart führt, als Frage mit allen möglichen Antworten, meist Ja/Nein, in der Reihenfolge des Ablaufs)_
+
+1. Reklamation? → Ja: Ende: Fall geht an die Reklamation / Nein: Stimmt Bestellnummer
+2. 30 Tage überschritten? → Ja: Kulanz / Nein: Etikett wird ausgestellt
+3. Kulanz → Ja: Etikett wird ausgestellt / Nein: Kundenservice informiert Kunden
+
+| Ausgang            | Wohin führt der Ausgang?                         |
+| ------------------ | ------------------------------------------------ |
+| Reklamation → Ja   | Ende: Übergabe an die Reklamation, Art: Übergabe |
+| Reklamation → Nein | weiter zu „Stimmt Bestellnummer?“                |
+| 30 Tage → Ja       | weiter zu „Kulanz?“                              |
+| 30 Tage → Nein     | weiter zu „Etikett wird ausgestellt“             |
+| Kulanz → Ja        | weiter zu „Etikett wird ausgestellt“             |
+| Kulanz → Nein      | Ende: Rückgabe wurde abgelehnt, Art: Nein-Weg    |
+
+- **Wer entscheidet?** _(Regel mit zwei Antworten → später If · Regel mit mehr Antworten → später Switch · Mensch → später Mensch-Schritt, nicht automatisierbar)_
+
+  - Reklamation: 👤 Mensch-Schritt, entscheidet: Kundenservice
+  - 30 Tage überschritten: If (Regel mit zwei Antworten)
+  - Kulanz: 👤 Mensch-Schritt, entscheidet: Inhaberin
+
+- **Hängen sie voneinander ab?** _(Gibt es eine Entscheidung nur nach einer bestimmten Antwort auf eine andere? Beispiel: Den Manager fragt man nur, wenn der Betrag über der Grenze liegt.)_
+
+  - Reklamation: wird immer gestellt.
+  - 30 Tage überschritten: nur, wenn keine Reklamation ist und die Bestellnummer stimmt.
+  - Kulanz: nur, wenn die 30 Tage überschritten werden.
 
 _Nicht hierher gehören Prüfungen, bei denen ein Nein in einen Fehlerpfad führt (z. B. „Ist die Quittung dabei?"). Die stehen in Abschnitt 2 unter Fehlerpfade. In n8n wird auch daraus ein If-Node. Der Unterschied liegt darin, wohin der Nein-Zweig führt: zu einem Ergebnis (Entscheidung) oder in eine Schleife, Nachfrage oder Fehlermeldung (Fehlerpfad)._
+
 _Probe: Jeder Ausgang deiner Entscheidungen landet bei einer Ergebnisart aus Abschnitt 2._
+
 
 **Testfälle**
 
 _Jeder Pfad braucht mindestens einen Testfall, auch jeder Fehlerpfad. Grenzwerte kommen zusätzlich dazu._
 
-| Eingabe               | erwartetes Ergebnis |
-| --------------------- | ------------------- |
-| Normalfall …          |                     |
-| weitere Verzweigung … |                     |
-| Nein-Weg …            |                     |
-| Grenzwert …           |                     |
-| Fehler 1 …            |                     |
-| Fehler 2 …            |                     |
+| Eingabe                                                                                                                                                | erwartetes Ergebnis                     |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------- |
+| **Normalfall:** Grund keine Reklamation, Bestellnummer stimmt, innerhalb von 30 Tagen, Kundin schickt Ware zurück, Ware vollständig und unbeschädigt   | Ende: Rückgabe abgeschlossen            |
+| **weitere Verzweigung:** Grund ist Reklamation                                                                                                         | Ende: Fall geht an die Reklamation      |
+| **weitere Verzweigung:** keine Reklamation, Bestellnummer stimmt, 30 Tage überschritten, Inhaberin nimmt zurück, Ware kommt zurück, Zustand in Ordnung | Ende: Rückgabe abgeschlossen            |
+| **Nein-Weg:** keine Reklamation, Bestellnummer stimmt, 30 Tage überschritten, Inhaberin lehnt Kulanz ab                                                | Ende: Rückgabe wurde abgelehnt          |
+| **Grenzwert:** keine Reklamation, Bestellnummer stimmt, höchstens 30 Tage (Annahme: ab Lieferdatum, G2 Z. 12)                                          | weiter zu Etikett wird ausgestellt      |
+| **Grenzwert:** keine Reklamation, Bestellnummer stimmt, ab 31 Tage ist der Wert überschritten (Annahme: ab Lieferdatum, G2 Z. 12)                      | weiter zu Kulanz                        |
+| **Fehler 1:** keine Reklamation, Bestellnummer stimmt nicht, Kundin antwortet nicht                                                                    | Unklar                                  |
+| **Schleife:** keine Reklamation, Bestellnummer stimmt nicht, Kundin antwortet auf die Rückfrage                                                        | weiter zu Rückgabeformular wird geprüft |
+| **Fehler 2:** keine Reklamation, Bestellnummer stimmt, innerhalb von 30 Tagen, Kundin schickt keine Ware zurück                                        | Ende: Rückgabe wurde geschlossen        |
+| **Fehler 3:** keine Reklamation, Bestellnummer stimmt, innerhalb von 30 Tagen, Kundin schickt Ware zurück, Ware ist beschädigt oder unvollständig      | Unklar                                  |
 
 ---
 
