@@ -414,4 +414,5 @@ _Hier kommt hin, was unklar, widersprüchlich oder nicht gefragt ist, auch wenn 
 | Was passiert bei einer Reklamation? Der Kundenservice sagt nur „das läuft anders“.       | Abschnitt 4, Flussdiagramm und Swimlane, Ende „Fall geht an die Reklamation“ (G2 Z. 10) | Inhaberin                |
 | Nimmt das Shopsystem das Rückgabeformular automatisch an? (Annahme, gesagt wurde nur: Rückgaben stehen im Shopsystem in einer Liste.) | Abschnitt 4, Swimlane, Bahn „Shopsystem“ (Annahme) | Kundenservice, Freelancer |
 | Bis zu wie vielen Tagen nach Fristende sagt die Inhaberin meistens Ja zur Kulanz („nicht viel zu spät“)? Zählt es, ob die Kundin schon öfter bestellt hat? | Abschnitt 5, Kulanz (G4 Z. 39 und 40) | Inhaberin |
+| Woran erkennt der Kundenservice eine Reklamation? Zählt nur „kaputt angekommen“ oder auch anderes? (Er liest dafür den Freitext.) |	Abschnitt 5, Reklamation (G2 Z. 10)          | Kundenservice, Inhaberin |
 
