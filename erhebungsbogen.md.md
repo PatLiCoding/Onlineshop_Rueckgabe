@@ -272,18 +272,35 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 <img src="legende.png" alt="Legende" height="400">
 
 ![Flussdiagramm](flussdiagramm.png)
+
 ![Swimlane](swimlane.png)
 
 **Rollen und Bahnen**
 
-- **Rollen:** mit Bahn: … · ohne Bahn: … _(jede Rolle aus den Gesprächen und jeder weitere Beteiligte, auch wer nicht befragt wurde)_
+- **Rollen:** mit Bahn: Kundin, Kundenservice, Inhaberin, Lager, Shopsystem · ohne Bahn: Paketdienst, Freelancer _(jede Rolle aus den Gesprächen und jeder weitere Beteiligte, auch wer nicht befragt wurde)_
 
 _Ein Diagramm zeigt, was drin ist, nicht, was fehlt. Diese Zeile zeigt, ob jemand vergessen wurde._
 
 **Hinweise zu den Diagrammen**
 
-- **Mensch-Schritte markiert mit:** … · **welche:** … _(Mensch-Schritt heißt: Dieser Schritt bleibt auch nach der Automatisierung beim Menschen. Das zeigt keine Bahn, nur die Markierung.)_
-- **Wo die Fehlerpfade abgehen:** Fehler 1 … · Fehler 2 … _(Lernnachweis: hilft uns beim Bewerten der Screenshots)_
+- **Mensch-Schritte markiert mit:** 👤 · **welche:** 
+  1. Rückgabeformular wird geprüft
+  2. Reklamation
+  3. Rückfrage wird gestellt
+  4. Kulanz
+  5. Kundenservice informiert Kunden
+  6. Ware wird geprüft
+  7. Ware kommt zurück ins Regal
+  8. Rückgabe wird eingebucht
+
+_(Mensch-Schritt heißt: Dieser Schritt bleibt auch nach der Automatisierung beim Menschen. Das zeigt keine Bahn, nur die Markierung.)_
+
+- **Wo die Fehlerpfade abgehen:** 
+  - Fehler 1 (F1): Raute "Stimmt Bestellnummer?", bei Nein 
+  - Fehler 2 (F2): Raute "Kundin verschickt Ware?", bei Nein
+  - Fehler 3 (F3): Raute "Beschädigt oder Unvollständig?", bei Ja
+
+_(Lernnachweis: hilft uns beim Bewerten der Screenshots)_
 
 **Die sieben Primitive**
 
@@ -291,15 +308,15 @@ _Ein Diagramm zeigt, was drin ist, nicht, was fehlt. Diese Zeile zeigt, ob jeman
 
 _Zu jedem steht, in welchem Diagramm und an welcher Stelle er vorkommt, oder dass er fehlt. „Fehlt" ist eine zulässige Antwort._
 
-| Primitiv       | wo im Diagramm |
-| -------------- | -------------- |
-| Trigger        |                |
-| Schritt        |                |
-| Verzweigung    |                |
-| Schleife       |                |
-| Datenobjekt    |                |
-| Mensch-Schritt |                |
-| Fehlerpfad     |                |
+| Primitiv       | wo im Diagramm               |
+| -------------- | ---------------------------- |
+| Trigger        |  Flussdiagramm: grüner Kasten "Rückgabeformular wird abgeschickt" |
+| Schritt        |  Flussdiagramm: blauer Kasten "Rückgabeformular wird geprüft"     |
+| Verzweigung    |  Flussdiagramm: Orange Raute "Reklamation"                        |
+| Schleife       | Flussdiagramm: lila Pfeile von "Rückfrage wird gestellt" über "Kommt eine Antwort?" (Ja) zurück zu "Rückgabeformular wird geprüft" |
+| Datenobjekt    |  Flussdiagramm: 🗐  "Rückgabeformular wird abgeschickt"           |
+| Mensch-Schritt |  Flussdiagramm: 👤  "Rückgabeformular wird geprüft"              |
+| Fehlerpfad     | Flussdiagramm: F1 bei "Stimmt Bestellnummer?" (Nein), F2 bei "Kundin verschickt Ware?" (Nein), F3 bei "Beschädigt oder Unvollständig?" (Ja) |
 
 **Standards: die vier Hauptfragen**
 
@@ -307,12 +324,13 @@ _Zu jedem steht, in welchem Diagramm und an welcher Stelle er vorkommt, oder das
 
 _Prüf bei jeder Frage, ob deine Mappe sie beantwortet. Schreib „beantwortet, Abschnitt …" oder „offen" mit kurzem Grund. „Offen" ist kein Fehler._
 
-| Methode  | Hauptfrage                                   | was gemeint ist                                                              | bei diesem Fall |
-| -------- | -------------------------------------------- | ---------------------------------------------------------------------------- | --------------- |
-| Swimlane | Wer macht was in welcher Reihenfolge?        | die Methode aus dem Kurs: eine Bahn je Rolle, eigene Zeichen, keine Norm     |                 |
-| BPMN     | Was passiert im Geschäftsprozess?            | dasselbe in genormten Zeichen. Zeichnest du mit eigenen Zeichen: meist offen |                 |
-| DMN      | Wie entscheiden wir innerhalb des Prozesses? | Entscheidungsbaum, Entscheidungen in Abschnitt 5                             |                 |
-| UML      | Wie ist das System gebaut?                   | der technische Aufbau der Automatisierung. Solange nichts gebaut ist: offen  |                 |
+
+| Methode   | Hauptfrage                                    | was gemeint ist                                                               | bei diesem Fall                                                                |
+| --------- | --------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Swimlane  | Wer macht was in welcher Reihenfolge?         | die Methode aus dem Kurs: eine Bahn je Rolle, eigene Zeichen, keine Norm      | beantwortet, Abschnitt 4 (Swimlane mit Bahnen je Rolle und Shopsystem)                                        |
+| BPMN      | Was passiert im Geschäftsprozess?             | dasselbe in genormten Zeichen. Zeichnest du mit eigenen Zeichen: meist offen  | offen, weil ich eigene Zeichen benutzt habe (👤, lila Pfeile, F1, F2 und F3) und keine genormten BPMN-Zeichen |
+| DMN       | Wie entscheiden wir innerhalb des Prozesses?  | Entscheidungsbaum, Entscheidungen in Abschnitt 5                              |                                                                                                               |
+| UML       | Wie ist das System gebaut?                    | der technische Aufbau der Automatisierung. Solange nichts gebaut ist: offen   | offen, weil noch nichts gebaut wurde, sondern nur geschätzt (Schätzung des Freelancers, G4).                  |
 
 ---
 
