@@ -228,7 +228,10 @@ Wartung:
 
 **Urteil:** Lohnt sich nur, wenn man feste Regeln setzt, wie Ablauf der Frist oder bei der Schließung der Rückgabe. Rechnerisch beträgt die Amortisation schon jetzt ≈ 10,3 Monate, ab Jahr 2 + 70 h/Jahr.
 
-**Bus-Faktor:** Die Rückgaben macht nur eine Person im Kundenservice (G2 Z. 23 und 24). Im Urlaub bleiben sie liegen, niemand übernimmt (G2 Z. 25). Bei Ausfall gilt vermutlich dasselbe (Annahme).
+**Bus-Faktor:**
+1. Die Rückgaben macht nur eine Person im Kundenservice (G2 Z. 23 und 24). Im Urlaub bleiben sie liegen, niemand übernimmt (G2 Z. 25). Bei Ausfall gilt vermutlich dasselbe (Annahme).
+2. Die Kulanz entscheidet nur die Inhaberin („Kulanz entscheide nur ich“, Abschnitt 0, Z. 41). Wer bei Ausfall übernimmt, wurde nicht gefragt (Abschnitt 0, Z. 50).
+3. Das Lager prüft, ob alles drin und unbenutzt ist, legt die Ware zurück ins Regal und bucht die Rückgabe im Shopsystem als eingegangen (Abschnitt 0, G3 Z. 28 bis 30). Ob es eine Vertretung gibt, wurde nicht gefragt (Abschnitt 0, Z. 51).
 
 ---
 
