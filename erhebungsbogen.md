@@ -70,6 +70,18 @@ Die Kundin möchte eine Rückgabe stellen und füllt dafür ein Formular mit Bes
 45. Bau einer Automatisierung: etwa 60 Stunden (gesagt, Schätzung vom Freelancer) [G4]
 46. Wartung: 20 Stunden im Jahr (gesagt, Schätzung vom Freelancer) [G4]
 
+**Nicht gefragt**:
+
+47. [nicht gefragt] Wird die Kundin über eine Schließung der Rückgabe informiert? (fragen: Kundenservice, Inhaberin)
+48. [nicht gefragt] Was passiert genau mit einer Reklamation? (fragen: Inhaberin)
+49. [nicht gefragt] Was passiert, wenn die Kundin auf die Rückfrage nicht antwortet? (fragen: Inhaberin)
+50. [nicht gefragt] Was passiert, wenn die Inhaberin ausfällt? (fragen: Inhaberin)
+51. [nicht gefragt] Gibt es eine Vertretung für das Lager? (fragen: Lager, Inhaberin)
+52. [nicht gefragt] Wie viele Durchläufe sind es bei Saisonspitzen, wie z. B. im Januar? (fragen: Kundenservice)
+53. [nicht gefragt] Wie lange dauert ein Durchlauf für eine Absage? (fragen: Kundenservice, Inhaberin)
+54. [nicht gefragt] Wie viele Absagen gibt es im Monat? (fragen: Kundenservice, Inhaberin)
+55. [nicht gefragt] Wie lange dauert es, eine Rückgabe zu schließen? (fragen: Kundenservice)
+
 ---
 
 ## 1 · Zwei Ebenen
@@ -329,9 +341,9 @@ Nur in der Swimlane zusätzlich markiert: „antwortet“, „Antwortet nicht“
 | Offene Frage / offener Punkt                                                                                            | Wo in der Mappe                                          | Wen fragen?              |
 | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | ------------------------ |
 | Beschädigte oder unvollständige Ware: Was passiert danach?                                                              | Abschnitt 2, Fehlerpfade (G3 Z. 34 und 35)               | Kundenservice, Inhaberin |
-| Schnittstelle (API), Zugang, und testen                                                                                 | Abschnitt 2, System (G4 Z. 45 und 46)                    | Freelancer, Inhaberin    |
+| Schnittstelle (API), Zugang, und Testen                                                                                 | Abschnitt 2, System (G4 Z. 45 und 46)                    | Freelancer, Inhaberin    |
 | Datum: Zählen die 30 Tage ab Lieferung oder ab Bestellung?                                                              | Abschnitt 2, Daten (G2 Z. 12, G4 Z. 38)                  | Inhaberin                |
-| Schließen: Nach welcher Frist wird eine Rückgabe ohne Paket geschlossen? (Kundenservice sagt es gibt keine klare Regel) | Abschnitt 2, Ergebnisarten (G2 Z. 22)                    | Inhaberin                |
+| Schließen: Nach welcher Frist wird eine Rückgabe ohne Paket geschlossen? (Kundenservice sagt, es gibt keine klare Regel) | Abschnitt 2, Ergebnisarten (G2 Z. 22)                    | Inhaberin                |
 | Schließen: Wer informiert die Kundin?                                                                                   | Abschnitt 2, Ergebnisarten (G2 Z. 21)                    | Kundenservice, Inhaberin |
 | Rückfrage: Was passiert, wenn die Kundin nicht antwortet? Wann wird die Rückgabe dann geschlossen?                      | Abschnitt 2, Fehlerpfade (G2 Z. 15)                      | Kundenservice, Inhaberin |
 | Absage: Wie viele im Monat, und wie lange dauert eine?                                                                  | Abschnitt 3, Basiszahlen (Zeile Absage)                  | Kundenservice            |
@@ -339,6 +351,8 @@ Nur in der Swimlane zusätzlich markiert: „antwortet“, „Antwortet nicht“
 | Schließung: Wie lange dauert ein Durchlauf?                                                                             | Abschnitt 3, Basiszahlen (Zeile Schließung)              | Kundenservice            |
 | Macht der Freelancer auch die Wartung der Automatisierung?                                                              | Abschnitt 3, Was beim Menschen bleibt                    | Freelancer, Inhaberin    |
 | Was passiert, wenn der Kundenservice ausfällt?                                                                          | Abschnitt 3, Bus-Faktor                                  | Kundenservice, Inhaberin |
+| Was passiert, wenn die Inhaberin ausfällt?  | Abschnitt 3, Bus-Faktor (Abschnitt 0, Z. 50) | Inhaberin        |
+| Gibt es eine Vertretung für das Lager?      | Abschnitt 3, Bus-Faktor (Abschnitt 0, Z. 51) | Lager, Inhaberin |
 | Wie viele Durchläufe sind es bei Saisonspitzen, wie z. B. im Januar?                                                    | Abschnitt 3, Basiszahlen (Zeile Anmeldung), <br>G2 Z. 16 | Kundenservice            |
 | Wie viele werden wirklich geschlossen im Monat (jedes zehnte Etikett, bezogen auf welche Zahl)?                         | Abschnitt 3, Basiszahlen (Zeile Schließung), <br>G2 Z. 20| Kundenservice            |
 | Was passiert bei einer Reklamation? Der Kundenservice sagt nur „das läuft anders“.       | Abschnitt 4, Flussdiagramm und Swimlane, Ende „Fall geht an die Reklamation“ (G2 Z. 10) | Inhaberin                |
